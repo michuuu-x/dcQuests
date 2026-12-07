@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZUŻYTE KILOFY' # Nazwa zadania
+order: 36 # Kolejność w menu kategorii
+material: STONE_PICKAXE # Ikona zadania
+type: BREAK_ITEM # Rodzaj celu — zużycie przedmiotu do końca
+filter: [WOODEN_PICKAXE, STONE_PICKAXE, IRON_PICKAXE, GOLDEN_PICKAXE, DIAMOND_PICKAXE, NETHERITE_PICKAXE] # Zużyte przedmioty
+description: 'Zużyj do końca <amount> kilofów!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 300
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '300⛃']
+  2:
+    amount: 4
+    money: 600
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '600⛃']
+  3:
+    amount: 8
+    money: 900
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '900⛃']
+  4:
+    amount: 16
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']

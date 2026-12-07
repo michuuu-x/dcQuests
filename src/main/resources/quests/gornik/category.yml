@@ -1,0 +1,21 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Ustawienia kategorii. Zadania tej kategorii to pozostałe pliki .yml w tym folderze.
+name: 'GÓRNIK' # Nazwa kategorii w nazwach zadań (GÓRNIK | ZIEMIA #1)
+title: '<black><bold>ZADANIA GÓRNIKA' # Tytuł menu kategorii; pusty = title z menus/category.yml
+cooldown: 120h # Odnowa zadań tej kategorii (np. 120h, 2d 12h, 0, -1); bez klucza = quests.default-cooldown
+
+# Przycisk kategorii w menu głównym. <total> = liczba zadań, <completed> = twoje wykonane
+menu:
+  slot: 11 # Slot w menus/main.yml
+  material: STONE_PICKAXE # Ikona (można też użyć head: <tekstura>)
+  name: '<color:#fcb138><bold>ZADANIA GÓRNIKA'
+  lore:
+    - '<dark_gray>•</dark_gray> <white>Lubisz <color:#fc7544>kopać</color><white>? Zbierać <color:#fc7544>surowce</color><white>?'
+    - '<dark_gray>•</dark_gray> <white>Idealna kategoria dla Ciebie.'
+    - ''
+    - '<dark_gray>•</dark_gray> <white>Łącznie zadań<dark_gray>:</dark_gray> <yellow><total>'
+    - '<dark_gray>•</dark_gray> <white>Wykonanych zadań<dark_gray>:</dark_gray> <yellow><completed>'
+    - ''
+    - '<gradient:#FF6E1B:#FFAC27>Kliknij</gradient> <dark_gray>|</dark_gray> <white>żeby podejrzeć'

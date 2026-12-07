@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PRZEWODNIK' # Nazwa zadania
+order: 39 # Kolejność w menu kategorii
+material: CONDUIT # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [CONDUIT] # Wytworzone przedmioty
+description: 'Wytwórz <amount> przewodników!' # Opis celu
+
+levels:
+  1:
+    amount: 1
+    money: 1000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1000⛃']
+  2:
+    amount: 2
+    money: 2000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '2000⛃']
+  3:
+    amount: 3
+    money: 3000
+    commands: ['crate key give <player> rybak 3']
+    rewards: ['3x Klucz Rybaka', '3000⛃']
+  4:
+    amount: 4
+    money: 4000
+    commands: ['crate key give <player> rybak 3']
+    rewards: ['3x Klucz Rybaka', '4000⛃']

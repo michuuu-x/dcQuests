@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'SADZONKI' # Nazwa zadania
+order: 5 # Kolejność w menu kategorii
+material: OAK_SAPLING # Ikona zadania
+type: PLACE # Rodzaj celu — stawianie bloków
+filter: [OAK_SAPLING, BIRCH_SAPLING, SPRUCE_SAPLING, DARK_OAK_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, CHERRY_SAPLING] # Co się liczy
+description: 'Posadź <amount> sadzonek drzew!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 200
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '200⛃']
+  2:
+    amount: 32
+    money: 400
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '400⛃']
+  3:
+    amount: 64
+    money: 600
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '600⛃']
+  4:
+    amount: 128
+    money: 800
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '800⛃']

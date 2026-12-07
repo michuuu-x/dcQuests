@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'RYBA TROPIKALNA' # Nazwa zadania
+order: 5 # Kolejność w menu kategorii
+material: TROPICAL_FISH # Ikona zadania
+type: FISH_CAUGHT # Rodzaj celu — złowienie przedmiotu wędką
+filter: [TROPICAL_FISH] # Złowione przedmioty
+description: 'Złów <amount> ryb tropikalnych!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 400
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '400⛃']
+  2:
+    amount: 4
+    money: 800
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '800⛃']
+  3:
+    amount: 6
+    money: 1200
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1200⛃']
+  4:
+    amount: 8
+    money: 1600
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1600⛃']

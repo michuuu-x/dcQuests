@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PRYZMARYNOWE CEGŁY' # Nazwa zadania
+order: 33 # Kolejność w menu kategorii
+material: PRISMARINE_BRICKS # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [PRISMARINE, PRISMARINE_BRICKS, DARK_PRISMARINE] # Wytworzone przedmioty
+description: 'Wytwórz <amount> bloków pryzmarynu!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 300
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '300⛃']
+  2:
+    amount: 32
+    money: 600
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '600⛃']
+  3:
+    amount: 64
+    money: 900
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '900⛃']
+  4:
+    amount: 128
+    money: 1200
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1200⛃']

@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ŻELAZO' # Nazwa zadania
+order: 4 # Kolejność w menu kategorii
+material: IRON_ORE # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [IRON_ORE, DEEPSLATE_IRON_ORE] # Co się liczy
+description: 'Wykop <amount> rud żelaza!' # Opis celu
+
+levels:
+  1:
+    amount: 24
+    money: 300
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '300⛃']
+  2:
+    amount: 48
+    money: 600
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '600⛃']
+  3:
+    amount: 96
+    money: 900
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '900⛃']
+  4:
+    amount: 192
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']

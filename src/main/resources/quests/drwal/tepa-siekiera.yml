@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'TĘPA SIEKIERA' # Nazwa zadania
+order: 41 # Kolejność w menu kategorii
+material: IRON_AXE # Ikona zadania
+type: DAMAGE_ITEM # Rodzaj celu — uszkodzenie przedmiotu (postęp = utracona wytrzymałość)
+filter: [WOODEN_AXE, STONE_AXE, COPPER_AXE, IRON_AXE, GOLDEN_AXE, DIAMOND_AXE, NETHERITE_AXE] # Siekiery
+description: 'Zużyj <amount> punktów wytrzymałości siekier!' # Opis celu
+
+levels:
+  1:
+    amount: 500
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 1000
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 2000
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 4000
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

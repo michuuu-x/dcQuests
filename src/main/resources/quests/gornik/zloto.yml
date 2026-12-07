@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZŁOTO' # Nazwa zadania
+order: 5 # Kolejność w menu kategorii
+material: GOLD_ORE # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [GOLD_ORE, DEEPSLATE_GOLD_ORE, NETHER_GOLD_ORE] # Co się liczy
+description: 'Wykop <amount> rud złota!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 400
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '400⛃']
+  2:
+    amount: 32
+    money: 800
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '800⛃']
+  3:
+    amount: 64
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']
+  4:
+    amount: 128
+    money: 1600
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1600⛃']

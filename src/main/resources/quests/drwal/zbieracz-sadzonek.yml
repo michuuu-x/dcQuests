@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZBIERACZ SADZONEK' # Nazwa zadania
+order: 67 # Kolejność w menu kategorii
+material: BIRCH_SAPLING # Ikona zadania
+type: PICKUP_ITEM # Rodzaj celu — podniesienie przedmiotu (postęp = liczba sztuk)
+filter: [OAK_SAPLING, SPRUCE_SAPLING, BIRCH_SAPLING, JUNGLE_SAPLING, ACACIA_SAPLING, DARK_OAK_SAPLING, CHERRY_SAPLING, PALE_OAK_SAPLING, MANGROVE_PROPAGULE] # Sadzonki
+description: 'Zbierz <amount> sadzonek!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 64
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 128
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 256
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

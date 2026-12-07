@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'LAMY' # Nazwa zadania
+order: 32 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 9f7d90b305aa64313c8d4404d8d652a96eba8a754b67f4347dcccdd5a6a63398 # Główka moba (tekstura z textures.minecraft.net)
+type: BREED_ENTITY # Rodzaj celu — rozmnażanie zwierząt
+filter: [LLAMA] # Mob
+description: 'Rozmnóż <amount> lam!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 400
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '400⛃']
+  2:
+    amount: 8
+    money: 800
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '800⛃']
+  3:
+    amount: 16
+    money: 1200
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1200⛃']
+  4:
+    amount: 32
+    money: 1600
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1600⛃']

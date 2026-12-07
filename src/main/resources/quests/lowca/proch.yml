@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PROCH' # Nazwa zadania
+order: 74 # Kolejność w menu kategorii
+material: GUNPOWDER # Ikona zadania
+type: PICKUP_ITEM # Rodzaj celu — podniesienie przedmiotu (postęp = liczba sztuk)
+filter: [GUNPOWDER] # Proch (z creeperów, ghastów i czarownic)
+description: 'Zbierz <amount> prochu!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 300
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '300⛃']
+  2:
+    amount: 64
+    money: 600
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '600⛃']
+  3:
+    amount: 128
+    money: 900
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '900⛃']
+  4:
+    amount: 256
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']

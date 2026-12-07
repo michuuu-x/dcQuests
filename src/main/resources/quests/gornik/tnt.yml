@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'MATERIAŁY WYBUCHOWE' # Nazwa zadania
+order: 40 # Kolejność w menu kategorii
+material: TNT # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [TNT] # Wytworzone przedmioty
+description: 'Wytwórz <amount> bloków TNT!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 500
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '500⛃']
+  2:
+    amount: 32
+    money: 1000
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '1000⛃']
+  3:
+    amount: 64
+    money: 1500
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1500⛃']
+  4:
+    amount: 128
+    money: 2000
+    commands: ['crate key give <player> gornik 3']
+    rewards: ['3x Klucz Górnika', '2000⛃']

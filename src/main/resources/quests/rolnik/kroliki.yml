@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'KRÓLIKI' # Nazwa zadania
+order: 35 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 3e169af9f73ef00dce0dedf750e482197e4ed5e45f1aedee25e91155afe0e1bd # Główka moba (tekstura z textures.minecraft.net)
+type: BREED_ENTITY # Rodzaj celu — rozmnażanie zwierząt
+filter: [RABBIT] # Mob
+description: 'Rozmnóż <amount> królików!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 300
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '300⛃']
+  2:
+    amount: 16
+    money: 600
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '600⛃']
+  3:
+    amount: 32
+    money: 900
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '900⛃']
+  4:
+    amount: 64
+    money: 1200
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1200⛃']

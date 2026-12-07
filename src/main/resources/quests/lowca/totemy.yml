@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'TOTEMY' # Nazwa zadania
+order: 79 # Kolejność w menu kategorii
+material: TOTEM_OF_UNDYING # Ikona zadania
+type: PICKUP_ITEM # Rodzaj celu — podniesienie przedmiotu (postęp = liczba sztuk)
+filter: [TOTEM_OF_UNDYING] # Totemy nieśmiertelności (z przywoływaczy)
+description: 'Zdobądź <amount> totemów nieśmiertelności!' # Opis celu
+
+levels:
+  1:
+    amount: 1
+    money: 600
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '600⛃']
+  2:
+    amount: 2
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']
+  3:
+    amount: 4
+    money: 1800
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1800⛃']
+  4:
+    amount: 8
+    money: 2400
+    commands: ['crate key give <player> lowca 3']
+    rewards: ['3x Klucz Łowcy', '2400⛃']

@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'DIAMENT' # Nazwa zadania
+order: 6 # Kolejność w menu kategorii
+material: DIAMOND_ORE # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [DIAMOND_ORE, DEEPSLATE_DIAMOND_ORE] # Co się liczy
+description: 'Wykop <amount> rud diamentu!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 500
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '500⛃']
+  2:
+    amount: 8
+    money: 1000
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1000⛃']
+  3:
+    amount: 16
+    money: 1500
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1500⛃']
+  4:
+    amount: 32
+    money: 2500
+    commands: ['crate key give <player> gornik 3']
+    rewards: ['3x Klucz Górnika', '2500⛃']

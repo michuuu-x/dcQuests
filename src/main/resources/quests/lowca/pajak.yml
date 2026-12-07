@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PAJĄK' # Nazwa zadania
+order: 4 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: c87a96a8c23b83b32a73df051f6b84c2ef24d25ba4190dbe74f11138629b5aef # Główka moba (tekstura z textures.minecraft.net)
+type: KILL # Rodzaj celu — zabicie moba
+filter: [SPIDER, CAVE_SPIDER] # Moby
+description: 'Zabij <amount> pająków!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 300
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '300⛃']
+  2:
+    amount: 64
+    money: 600
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '600⛃']
+  3:
+    amount: 128
+    money: 900
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '900⛃']
+  4:
+    amount: 256
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']

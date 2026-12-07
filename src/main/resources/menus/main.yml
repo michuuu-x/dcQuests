@@ -1,0 +1,46 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 2
+
+# Menu główne (/zadania). Przyciski kategorii (slot, wygląd, opis) ustawia się w quests/<kategoria>/category.yml.
+title: '<black><bold>SERWEROWE ZADANIA' # Tytuł menu
+rows: 4 # Liczba rzędów menu (1-6)
+
+items:
+  # Topka wykonanych zadań. <total> = twoje wykonane zadania, <top> = linie topki (sekcja top niżej)
+  top:
+    slot: 4
+    material: ENDER_EYE
+    name: '<color:#fc7544><bold>TOPKA WYKONANYCH ZADAŃ'
+    lore:
+      - '<dark_gray>•</dark_gray> <white>Wykonałeś<dark_gray>:</dark_gray> <yellow><total> zadań'
+      - ''
+      - '<top>'
+  # Rozpoczęte zadania. <active> = rozpoczęte, <limit> = twój limit
+  active:
+    slot: 31
+    material: SPYGLASS
+    name: '<color:#fc7544><bold>ROZPOCZĘTE ZADANIA'
+    lore:
+      - '<dark_gray>•</dark_gray> <white>Rozpoczęte<dark_gray>:</dark_gray> <yellow><active><dark_gray>/</dark_gray><yellow><limit>'
+      - ''
+      - '<gradient:#FF6E1B:#FFAC27>Kliknij</gradient> <dark_gray>|</dark_gray> <white>żeby podejrzeć'
+
+# Linie topki w <top>
+top:
+  # Jedna linia: <position> = wpis z positions (albo numer), <name> = gracz, <total> = wykonane zadania
+  line: '<position> <white><name> <dark_gray>•</dark_gray> <yellow><total>'
+  # Oznaczenia kolejnych miejsc (brakujące miejsca dostają zwykły numer)
+  positions:
+    - '<color:#FFAC27>①'
+    - '<white>②'
+    - '<color:#fc7544>③'
+    - '<white>④'
+    - '<white>⑤'
+    - '<white>⑥'
+    - '<white>⑦'
+    - '<white>⑧'
+    - '<white>⑨'
+    - '<white>⑩'
+  # Linie, gdy nikt jeszcze nie wykonał zadania
+  empty:
+    - '<dark_gray>•</dark_gray> <white>Nikt jeszcze nie wykonał zadania.'

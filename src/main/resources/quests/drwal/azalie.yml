@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'AZALIE' # Nazwa zadania
+order: 74 # Kolejność w menu kategorii
+material: FLOWERING_AZALEA # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [AZALEA, FLOWERING_AZALEA] # Krzewy azalii
+description: 'Zetnij <amount> krzewów azalii!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 16
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 32
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 64
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

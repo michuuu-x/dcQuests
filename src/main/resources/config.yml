@@ -1,0 +1,117 @@
+# ================================
+#   dcQuests: Konfiguracja
+# ================================
+# Serwerowe zadania podzielone na kategorie (Górnik, Rolnik, Drwal...).
+# Każde zadanie ma poziomy (#1, #2, ...) — kolejny poziom odblokowuje się po wykonaniu poprzedniego.
+# Zadania są w folderze quests/<kategoria>/<zadanie>.yml, ustawienia kategorii w quests/<kategoria>/category.yml.
+# Format tekstów: MiniMessage + hex (np. <color:#05fa11>).
+# ================================
+
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Baza danych SQLite (jeden plik w folderze pluginu, zmiana wymaga restartu)
+database:
+  file: dcquests.db # Nazwa pliku bazy danych
+
+# Poziomy logów w konsoli
+logging:
+  info: true # Informacje (np. linie Detected: ...)
+  debug: false # Szczegóły do szukania błędów
+  warn: true # Ostrzeżenia o problemach (np. błędy w plikach zadań)
+
+placeholderapi: true # Użycie PlaceholderAPI w wiadomościach i menu (jeśli jest na serwerze)
+
+# Ustawienia zadań
+quests:
+  # Domyślna odnowa po wykonaniu poziomu (gdy kategoria i zadanie nie mają własnej):
+  # np. 120h, 2d 12h, 30m — 0 = od razu można powtórzyć, -1 = jednorazowe
+  default-cooldown: 120h
+  auto-track: true # true = rozpoczęte zadanie jest od razu śledzone, jeśli żadne inne nie jest
+  progress-only-tracked: false # true = postęp nalicza się tylko w śledzonym zadaniu
+  allow-cancel: true # true = gracz może anulować rozpoczęte zadanie (postęp przepada)
+  broadcast-completion: false # true = ogłoszenie na czacie, gdy ktoś wykona zadanie
+  save-interval-seconds: 60 # Co ile sekund zapisywać postęp graczy do bazy
+
+# Limit rozpoczętych naraz zadań (najwyższy z posiadanych wygrywa)
+limits:
+  default: 3 # Limit bez rangi
+  # Rangi: uprawnienie dcquests.limit.<ranga>: limit
+  ranks:
+    vip: 4
+    hero: 5
+    legenda: 6
+    sponsor: 8
+
+# Naliczanie postępu
+progress:
+  ignore-creative: true # true = gracze w trybie kreatywnym nie nabijają postępu
+  # false = ochrona przed farmieniem: zniszczenie postawionego bloku nie liczy się do BREAK, wyrzucone
+  # przedmioty do PICKUP_ITEM, a BUCKET_USE liczy tylko czerpanie z naturalnych źródeł i łapanie dzikich mobów
+  count-placed-blocks: false
+  only-grown-crops: true # true = HARVEST_CROP liczy tylko dojrzałe uprawy
+  # Światy, w których postęp się nie nalicza
+  disabled-worlds: []
+
+# Menu
+menu:
+  click-cooldown-ms: 100 # Odstęp między kliknięciami w menu (ochrona przed spamem)
+
+# Śledzenie zadania (wiadomość tracking.progress w messages.yml, domyślnie actionbar)
+tracking:
+  refresh-ticks: 40 # Co ile ticków odświeżać pasek postępu (20 = 1 sekunda), 0 = tylko przy postępie
+
+# Topka wykonanych zadań (menu główne i %dcquests_top_...%)
+top:
+  size: 8 # Liczba miejsc w topce
+  refresh-seconds: 300 # Co ile sekund odświeżać topkę
+
+# Formatowanie liczb w GUI i wiadomościach
+number-formatting:
+  # modes:
+  # 0 - formatted (np. 1,000.42)
+  # 1 - short (np. 1K)
+  # 2 - raw (np. 1000.4242)
+  mode: 1
+  # Wzór dla mode 0
+  formatted: '#,###.##'
+  # Język dla mode 1 (np. en_US, pl_PL)
+  short: en_US
+  # Symbol waluty używany przy wyświetlaniu cen i salda w GUI
+  currency-symbol: "⛃"
+
+# Wygląd czasu odnowy (np. 119h 59m)
+time:
+  day: d # Skrót dni
+  hour: h # Skrót godzin
+  minute: m # Skrót minut
+  second: s # Skrót sekund
+  separator: ' ' # Odstęp między jednostkami
+  hours-only: true # true = bez dni (119h 59m zamiast 4d 23h)
+
+# Dźwięki (sound: klucz dźwięku Minecraft, pusty = brak)
+sounds:
+  click: # Kliknięcie przycisku w menu
+    sound: ui.button.click
+    volume: 0.6
+    pitch: 1.0
+  start: # Rozpoczęcie zadania
+    sound: entity.experience_orb.pickup
+    volume: 0.8
+    pitch: 1.2
+  cancel: # Anulowanie zadania
+    sound: block.note_block.bass
+    volume: 0.8
+    pitch: 0.8
+  track: # Włączenie / wyłączenie śledzenia
+    sound: block.note_block.pling
+    volume: 0.6
+    pitch: 1.5
+  complete: # Wykonanie zadania
+    sound: ui.toast.challenge_complete
+    volume: 0.7
+    pitch: 1.0
+  error: # Zablokowane zadanie, odnowa, limit itp.
+    sound: entity.villager.no
+    volume: 0.8
+    pitch: 1.0

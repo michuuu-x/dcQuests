@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ŁUCZNIK' # Nazwa zadania
+order: 12 # Kolejność w menu kategorii
+material: BOW # Ikona zadania
+type: SHOOT_BOW # Rodzaj celu — strzał z łuku / kuszy
+filter: [BOW, CROSSBOW] # Broń
+description: 'Wystrzel <amount> strzał z łuku lub kuszy!' # Opis celu
+
+levels:
+  1:
+    amount: 64
+    money: 200
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '200⛃']
+  2:
+    amount: 128
+    money: 400
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '400⛃']
+  3:
+    amount: 256
+    money: 600
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '600⛃']
+  4:
+    amount: 512
+    money: 800
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '800⛃']

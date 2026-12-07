@@ -1,0 +1,20 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Ustawienia kategorii (opis kluczy: patrz quests/gornik/category.yml)
+name: 'ROLNIK' # Nazwa kategorii w nazwach zadań
+title: '<black><bold>ZADANIA ROLNIKA' # Tytuł menu kategorii
+cooldown: 120h # Odnowa zadań tej kategorii
+
+menu:
+  slot: 12 # Slot w menus/main.yml
+  material: HAY_BLOCK # Ikona
+  name: '<color:#fcb138><bold>ZADANIA ROLNIKA'
+  lore:
+    - '<dark_gray>•</dark_gray> <white>Masz ogromne <color:#fc7544>pola uprawne</color><white>? Dużo <color:#fc7544>bydła</color><white>?'
+    - '<dark_gray>•</dark_gray> <white>Dorób tutaj do wypłaty!'
+    - ''
+    - '<dark_gray>•</dark_gray> <white>Łącznie zadań<dark_gray>:</dark_gray> <yellow><total>'
+    - '<dark_gray>•</dark_gray> <white>Wykonanych zadań<dark_gray>:</dark_gray> <yellow><completed>'
+    - ''
+    - '<gradient:#FF6E1B:#FFAC27>Kliknij</gradient> <dark_gray>|</dark_gray> <white>żeby podejrzeć'

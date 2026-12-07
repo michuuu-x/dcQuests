@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PSZCZOŁY' # Nazwa zadania
+order: 37 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: d0299a2aae9a605b5dbd1945fc4368ccee88ae06e47dc90f953131e0d903b322 # Główka moba (tekstura z textures.minecraft.net)
+type: BREED_ENTITY # Rodzaj celu — rozmnażanie zwierząt
+filter: [BEE] # Mob
+description: 'Rozmnóż <amount> pszczół!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 300
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '300⛃']
+  2:
+    amount: 16
+    money: 600
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '600⛃']
+  3:
+    amount: 32
+    money: 900
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '900⛃']
+  4:
+    amount: 64
+    money: 1200
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1200⛃']

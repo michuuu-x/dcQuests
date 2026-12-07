@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZUŻYTE SIEKIERY' # Nazwa zadania
+order: 35 # Kolejność w menu kategorii
+material: STONE_AXE # Ikona zadania
+type: BREAK_ITEM # Rodzaj celu — zużycie przedmiotu do końca
+filter: [WOODEN_AXE, STONE_AXE, IRON_AXE, GOLDEN_AXE, DIAMOND_AXE, NETHERITE_AXE] # Zużyte przedmioty
+description: 'Zużyj do końca <amount> siekier!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 300
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '300⛃']
+  2:
+    amount: 4
+    money: 600
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '600⛃']
+  3:
+    amount: 8
+    money: 900
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '900⛃']
+  4:
+    amount: 16
+    money: 1200
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1200⛃']

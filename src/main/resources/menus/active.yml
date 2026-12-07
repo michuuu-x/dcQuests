@@ -1,0 +1,31 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 2
+
+# Rozpoczęte zadania gracza. Wygląd zadań bierze się z sekcji quest w menus/category.yml.
+# Placeholdery tytułu i przycisków: <page>, <pages>, <active>, <limit>
+title: '<black><bold>ROZPOCZĘTE ZADANIA'
+rows: 4 # Liczba rzędów menu (1-6)
+
+# Sloty rozpoczętych zadań (pojedyncze numery albo zakresy "od-do")
+item-slots: ['10-16', '19-25']
+
+items:
+  empty: # Pokazywany, gdy nie masz rozpoczętych zadań
+    slot: 13
+    material: BARRIER
+    name: '<color:#f01f1f><bold>BRAK ZADAŃ'
+    lore:
+      - '<dark_gray>•</dark_gray> <white>Nie masz rozpoczętych zadań.'
+      - '<dark_gray>•</dark_gray> <white>Wybierz kategorię w menu głównym.'
+  back: # Powrót do menu głównego
+    slot: 31
+    material: ARROW
+    name: '<white>⏴ Powrót'
+  previous: # Poprzednia strona (widoczna, gdy jest)
+    slot: 27
+    material: ARROW
+    name: '<white>⏴ Poprzednia strona'
+  next: # Następna strona (widoczna, gdy jest)
+    slot: 35
+    material: ARROW
+    name: '<white>Następna strona ⏵'

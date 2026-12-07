@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZŁOCONY CZERNIT' # Nazwa zadania
+order: 64 # Kolejność w menu kategorii
+material: GILDED_BLACKSTONE # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [GILDED_BLACKSTONE] # Złocony czernit z bastionów
+description: 'Wykop <amount> bloków złoconego czernitu!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 250
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '250⛃']
+  2:
+    amount: 16
+    money: 500
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '500⛃']
+  3:
+    amount: 32
+    money: 750
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '750⛃']
+  4:
+    amount: 64
+    money: 1000
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1000⛃']

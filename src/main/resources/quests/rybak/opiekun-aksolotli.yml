@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'OPIEKUN AKSOLOTLI' # Nazwa zadania
+order: 45 # Kolejność w menu kategorii
+material: AXOLOTL_BUCKET # Ikona zadania
+head: 21c3aa0d539208b47972bf8e72f0505cdcfb8d7796b2fcf85911ce94fd0193d0 # Główka moba (tekstura z textures.minecraft.net)
+type: BUCKET_USE # Rodzaj celu — złapanie dzikiego aksolotla wiadrem
+filter: [AXOLOTL_BUCKET] # Wiadro z aksolotlem
+description: 'Złap wiadrem <amount> dzikich aksolotli!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 250
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '250⛃']
+  2:
+    amount: 8
+    money: 500
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '500⛃']
+  3:
+    amount: 16
+    money: 750
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '750⛃']
+  4:
+    amount: 32
+    money: 1000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1000⛃']

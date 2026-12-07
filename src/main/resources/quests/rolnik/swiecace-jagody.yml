@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ŚWIECĄCE JAGODY' # Nazwa zadania
+order: 74 # Kolejność w menu kategorii
+material: GLOW_BERRIES # Ikona zadania
+type: HARVEST_CROP # Rodzaj celu — zbiór PPM z pnączy jaskiniowych
+filter: [CAVE_VINES, CAVE_VINES_PLANT] # Pnącza jaskiniowe ze świecącymi jagodami
+description: 'Zbierz <amount> razy świecące jagody!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 250
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '250⛃']
+  2:
+    amount: 64
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  3:
+    amount: 128
+    money: 750
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '750⛃']
+  4:
+    amount: 256
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']

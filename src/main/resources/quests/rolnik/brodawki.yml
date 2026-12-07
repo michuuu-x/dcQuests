@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'NETHEROWE BRODAWKI' # Nazwa zadania
+order: 14 # Kolejność w menu kategorii
+material: NETHER_WART # Ikona zadania
+type: HARVEST_CROP # Rodzaj celu — tylko dojrzałe uprawy
+filter: [NETHER_WART] # Blok uprawy
+description: 'Zbierz <amount> dojrzałych netherowych brodawek!' # Opis celu
+
+levels:
+  1:
+    amount: 128
+    money: 300
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '300⛃']
+  2:
+    amount: 256
+    money: 600
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '600⛃']
+  3:
+    amount: 512
+    money: 900
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '900⛃']
+  4:
+    amount: 1024
+    money: 1200
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1200⛃']

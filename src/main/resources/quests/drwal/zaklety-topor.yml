@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZAKLĘTA SIEKIERA' # Nazwa zadania
+order: 34 # Kolejność w menu kategorii
+material: DIAMOND_AXE # Ikona zadania
+type: ENCHANT_ITEM # Rodzaj celu — zaklęcie przedmiotu w stole
+filter: [WOODEN_AXE, STONE_AXE, IRON_AXE, GOLDEN_AXE, DIAMOND_AXE, NETHERITE_AXE] # Zaklinane przedmioty
+description: 'Zaklnij <amount> siekier w stole do zaklęć!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 400
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '400⛃']
+  2:
+    amount: 4
+    money: 800
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '800⛃']
+  3:
+    amount: 8
+    money: 1200
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1200⛃']
+  4:
+    amount: 16
+    money: 1600
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1600⛃']

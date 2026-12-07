@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'MARCHEWKA NA PATYKU' # Nazwa zadania
+order: 77 # Kolejność w menu kategorii
+material: CARROT_ON_A_STICK # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [CARROT_ON_A_STICK, WARPED_FUNGUS_ON_A_STICK] # Wędki do kierowania świnią i lawożercą
+description: 'Wytwórz <amount> wędek z przynętą!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 250
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '250⛃']
+  2:
+    amount: 4
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  3:
+    amount: 8
+    money: 750
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '750⛃']
+  4:
+    amount: 16
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']

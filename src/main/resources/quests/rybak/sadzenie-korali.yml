@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'SADZENIE KORALI' # Nazwa zadania
+order: 52 # Kolejność w menu kategorii
+material: BRAIN_CORAL # Ikona zadania
+type: PLACE # Rodzaj celu — postawienie bloku
+filter: [TUBE_CORAL, BRAIN_CORAL, BUBBLE_CORAL, FIRE_CORAL, HORN_CORAL, TUBE_CORAL_FAN, BRAIN_CORAL_FAN, BUBBLE_CORAL_FAN, FIRE_CORAL_FAN, HORN_CORAL_FAN, TUBE_CORAL_WALL_FAN, BRAIN_CORAL_WALL_FAN, BUBBLE_CORAL_WALL_FAN, FIRE_CORAL_WALL_FAN, HORN_CORAL_WALL_FAN] # Postawione koralowce i wachlarze
+description: 'Posadź <amount> koralowców!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 250
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '250⛃']
+  2:
+    amount: 32
+    money: 500
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '500⛃']
+  3:
+    amount: 64
+    money: 750
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '750⛃']
+  4:
+    amount: 128
+    money: 1000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1000⛃']

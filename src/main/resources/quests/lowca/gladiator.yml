@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'GLADIATOR' # Nazwa zadania
+order: 64 # Kolejność w menu kategorii
+material: NETHERITE_SWORD # Ikona zadania
+type: DEAL_DAMAGE # Rodzaj celu — zadane obrażenia (postęp = obrażenia)
+filter: [PLAYER] # Inni gracze (PvP)
+description: 'Zadaj <amount> obrażeń innym graczom!' # Opis celu
+
+levels:
+  1:
+    amount: 100
+    money: 300
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '300⛃']
+  2:
+    amount: 200
+    money: 600
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '600⛃']
+  3:
+    amount: 400
+    money: 900
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '900⛃']
+  4:
+    amount: 800
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']

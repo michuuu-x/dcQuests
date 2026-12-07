@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'BLOKI MIEDZI' # Nazwa zadania
+order: 71 # Kolejność w menu kategorii
+material: COPPER_BLOCK # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [CUT_COPPER, CHISELED_COPPER, COPPER_GRATE, COPPER_BULB] # Cięta, rzeźbiona miedź, kratki i lampy (blok miedzi to receptura odwracalna)
+description: 'Wytwórz <amount> ozdobnych bloków miedzi!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 250
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '250⛃']
+  2:
+    amount: 32
+    money: 500
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '500⛃']
+  3:
+    amount: 64
+    money: 750
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '750⛃']
+  4:
+    amount: 128
+    money: 1000
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1000⛃']

@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'SŁODKIE JAGODY' # Nazwa zadania
+order: 15 # Kolejność w menu kategorii
+material: SWEET_BERRIES # Ikona zadania
+type: HARVEST_CROP # Rodzaj celu — zbiór z krzaka (prawym przyciskiem albo niszcząc dojrzały krzak)
+filter: [SWEET_BERRY_BUSH] # Blok uprawy (SWEET_BERRY_BUSH, nie SWEET_BERRIES)
+description: 'Zbierz <amount> razy dojrzałe słodkie jagody!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 250
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '250⛃']
+  2:
+    amount: 64
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  3:
+    amount: 128
+    money: 750
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '750⛃']
+  4:
+    amount: 256
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']

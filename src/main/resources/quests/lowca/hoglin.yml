@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'HOGLIN' # Nazwa zadania
+order: 19 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 9bb9bc0f01dbd762a08d9e77c08069ed7c95364aa30ca1072208561b730e8d75 # Główka moba (tekstura z textures.minecraft.net)
+type: KILL # Rodzaj celu — zabicie moba
+filter: [HOGLIN, ZOGLIN] # Moby
+description: 'Zabij <amount> hoglinów lub zoglinów!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 400
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '400⛃']
+  2:
+    amount: 32
+    money: 800
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '800⛃']
+  3:
+    amount: 64
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']
+  4:
+    amount: 128
+    money: 1600
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1600⛃']

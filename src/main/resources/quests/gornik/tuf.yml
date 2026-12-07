@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'TUF' # Nazwa zadania
+order: 20 # Kolejność w menu kategorii
+material: TUFF # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [TUFF] # Co się liczy
+description: 'Wykop <amount> bloków tufu!' # Opis celu
+
+levels:
+  1:
+    amount: 128
+    money: 300
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '300⛃']
+  2:
+    amount: 256
+    money: 600
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '600⛃']
+  3:
+    amount: 512
+    money: 900
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '900⛃']
+  4:
+    amount: 1024
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']

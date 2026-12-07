@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'WITHEROWY SZKIELET' # Nazwa zadania
+order: 10 # Kolejność w menu kategorii
+material: WITHER_SKELETON_SKULL # Ikona zadania
+type: KILL # Rodzaj celu — zabicie moba
+filter: [WITHER_SKELETON] # Mob
+description: 'Zabij <amount> witherowych szkieletów!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 750
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '750⛃']
+  2:
+    amount: 16
+    money: 1500
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1500⛃']
+  3:
+    amount: 32
+    money: 2500
+    commands: ['crate key give <player> lowca 3']
+    rewards: ['3x Klucz Łowcy', '2500⛃']
+  4:
+    amount: 64
+    money: 4000
+    commands: ['crate key give <player> lowca 4']
+    rewards: ['4x Klucz Łowcy', '4000⛃']

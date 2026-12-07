@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZAKLĘTY KILOF' # Nazwa zadania
+order: 35 # Kolejność w menu kategorii
+material: DIAMOND_PICKAXE # Ikona zadania
+type: ENCHANT_ITEM # Rodzaj celu — zaklęcie przedmiotu w stole
+filter: [WOODEN_PICKAXE, STONE_PICKAXE, IRON_PICKAXE, GOLDEN_PICKAXE, DIAMOND_PICKAXE, NETHERITE_PICKAXE] # Zaklinane przedmioty
+description: 'Zaklnij <amount> kilofów w stole do zaklęć!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 400
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '400⛃']
+  2:
+    amount: 4
+    money: 800
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '800⛃']
+  3:
+    amount: 8
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']
+  4:
+    amount: 16
+    money: 1600
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1600⛃']

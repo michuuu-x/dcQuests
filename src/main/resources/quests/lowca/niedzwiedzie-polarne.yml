@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'NIEDŹWIEDZIE POLARNE' # Nazwa zadania
+order: 61 # Kolejność w menu kategorii
+material: POLAR_BEAR_SPAWN_EGG # Ikona zadania
+type: KILL # Rodzaj celu — zabicie moba
+filter: [POLAR_BEAR] # Niedźwiedzie polarne
+description: 'Upoluj <amount> niedźwiedzi polarnych!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 300
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '300⛃']
+  2:
+    amount: 8
+    money: 600
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '600⛃']
+  3:
+    amount: 16
+    money: 900
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '900⛃']
+  4:
+    amount: 32
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']

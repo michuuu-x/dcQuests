@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 2
+
+# Ustawienia wspólne dla wszystkich menu. Każde menu ma własny plik w folderze menus/.
+# Format MiniMessage + hex. Kursywa w nazwach i lore jest wyłączana automatycznie.
+# Placeholdery PlaceholderAPI działają w tytułach, nazwach i lore.
+#
+# Każdy przycisk w plikach menu ma klucze:
+#   slot              — miejsce w menu
+#   material          — materiał Minecraft (np. CHEST) albo przedmiot Nexo (np. 'nexo:ruby')
+#   head              — (opcjonalnie) główka: tekstura base64, link lub hash z textures.minecraft.net,
+#                       nick gracza albo <player> (główka oglądającego); material ustawia się wtedy na PLAYER_HEAD
+#   custom-model-data — (opcjonalnie) liczba dla paczki zasobów, -1 = brak
+#   item-flags        — (opcjonalnie) lista flag, np. [HIDE_ATTRIBUTES]; bez klucza = default-item-flags
+#   name, lore        — nazwa i opis
+#   sound             — (opcjonalnie) dźwięk z sekcji sounds w config.yml grany po kliknięciu (domyślnie click)
+#
+# Dekoracje (opcjonalna sekcja "decorations" w pliku menu) — przedmioty bez akcji
+# na wybranych slotach, np. inne szyby w rogach:
+#   decorations:
+#     rogi:
+#       material: ORANGE_STAINED_GLASS_PANE
+#       name: ' '
+#       slots: [0, 8, 27, 35]
+# Dekoracja nie zastępuje przycisku, który stoi w tym samym slocie.
+
+# Flagi dla przycisków, które nie mają własnego item-flags
+default-item-flags: [HIDE_ATTRIBUTES, HIDE_ADDITIONAL_TOOLTIP]
+
+# Wypełnienie pustych slotów (bez opisu)
+filler:
+  enabled: true # false = puste sloty zostają puste
+  material: BLACK_STAINED_GLASS_PANE # Materiał wypełnienia

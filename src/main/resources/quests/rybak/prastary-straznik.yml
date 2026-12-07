@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PRASTARY STRAŻNIK' # Nazwa zadania
+order: 40 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 8df4fec3aa34ceddb025a42c9fc435a8029b062598b325322ba3cb5e5f351c1f # Główka moba (tekstura z textures.minecraft.net)
+type: KILL # Rodzaj celu — zabicie moba
+filter: [ELDER_GUARDIAN] # Mob (3 w każdym podwodnym monumencie)
+description: 'Pokonaj <amount> prastarych strażników!' # Opis celu
+
+levels:
+  1:
+    amount: 1
+    money: 1000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1000⛃']
+  2:
+    amount: 3
+    money: 2000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '2000⛃']
+  3:
+    amount: 6
+    money: 3000
+    commands: ['crate key give <player> rybak 3']
+    rewards: ['3x Klucz Rybaka', '3000⛃']
+  4:
+    amount: 9
+    money: 4000
+    commands: ['crate key give <player> rybak 3']
+    rewards: ['3x Klucz Rybaka', '4000⛃']

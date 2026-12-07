@@ -1,0 +1,102 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Wiadomości pluginu. Format MiniMessage + hex.
+# Każda wiadomość może użyć kanałów: message (z prefiksem), message-list (bez prefiksu, użyj <prefix>),
+# actionbar, title, time-title, subtitle, time-subtitle (czasy: fadeIn;stay;fadeOut w sekundach).
+# error: true — "message" dostaje error-prefix zamiast prefix.
+# Puste lub brakujące kanały nie są używane.
+# Placeholdery: <nazwa> (opisane przy wiadomości), <prefix>, <error-prefix>, PlaceholderAPI (%...%).
+# W wiadomościach o zadaniu działają: <quest> (pełna nazwa, wg quest-name), <category>, <name>, <level>,
+# <description>, <amount>, <progress>, <required>, <percent>.
+
+prefix: '<gradient:#FF6E1B:#FFAC27><bold>ZADANIA |</bold></gradient> <reset>' # Prefiks dodawany do "message"
+error-prefix: '<gradient:#F01F1F:#FC4930><bold>BŁĄD |</bold></gradient> <reset>' # Prefiks wiadomości z error: true
+
+default-title-times: '0.5;2;0.5' # Czasy tytułu, gdy wiadomość nie ma własnych
+
+# Pełna nazwa zadania (<quest>): <category> = nazwa kategorii, <name> = nazwa zadania, <level> = poziom
+quest-name: '<category> <dark_gray>|</dark_gray> <name> #<level>'
+
+command:
+  # /zadania help
+  help:
+    message-list:
+      - ''
+      - '<prefix><yellow>Lista poleceń<dark_gray>:</dark_gray>'
+      - '<dark_gray>•</dark_gray> <white>/zadania</white> <dark_gray>|</dark_gray> <yellow>menu zadań</yellow>'
+      - '<dark_gray>•</dark_gray> <white>/zadania rozpoczete</white> <dark_gray>|</dark_gray> <yellow>twoje rozpoczęte zadania</yellow>'
+      - '<dark_gray>•</dark_gray> <white>/zadania kategoria <dark_gray>[</dark_gray>nazwa<dark_gray>]</dark_gray></white> <dark_gray>|</dark_gray> <yellow>otwiera kategorię zadań</yellow>'
+      - ''
+  player-only:
+    error: true
+    message: '<yellow>Tej komendy może użyć tylko gracz.'
+  reload:
+    message: '<yellow>Konfiguracja została <color:#05fa11>przeładowana</color><yellow>.'
+  # <category> = wpisana nazwa
+  unknown-category:
+    error: true
+    message: '<yellow>Nie ma kategorii <white><category></white><yellow>.'
+  # <id> = wpisane zadanie
+  unknown-quest:
+    error: true
+    message: '<yellow>Nie ma zadania <white><id></white><yellow> (np. <white>gornik:ziemia:1</white><yellow>).'
+  player-not-found:
+    error: true
+    message: '<yellow>Nie znaleziono gracza.'
+  # <player>
+  player-not-loaded:
+    error: true
+    message: '<yellow>Dane zadań gracza <white><player></white> jeszcze się wczytują. Spróbuj za chwilę.'
+  # <player>
+  admin-reset:
+    message: '<yellow>Usunięto cały postęp zadań gracza <white><player></white><yellow>.'
+  # <player>, <quest>
+  admin-complete:
+    message: '<yellow>Ukończono zadanie <white><quest></white> <yellow>graczowi <white><player></white><yellow>.'
+
+quest:
+  # Dane gracza jeszcze się wczytują (zaraz po wejściu na serwer)
+  not-loaded:
+    error: true
+    message: '<yellow>Twoje zadania jeszcze się wczytują. Spróbuj za chwilę.'
+  started:
+    message: '<yellow>Rozpocząłeś zadanie <white><quest></white><yellow>! <dark_gray>(</dark_gray><white><description></white><dark_gray>)</dark_gray>'
+  cancelled:
+    message: '<yellow>Anulowałeś zadanie <white><quest></white><yellow>. Postęp został utracony.'
+  cancel-disabled:
+    error: true
+    message: '<yellow>Rozpoczętych zadań nie można anulować.'
+  tracked:
+    message: '<yellow>Śledzisz zadanie <white><quest></white><yellow>.'
+  untracked:
+    message: '<yellow>Przestałeś śledzić zadanie <white><quest></white><yellow>.'
+  # <required-quest> = zadanie, które trzeba najpierw wykonać
+  locked:
+    error: true
+    message: '<yellow>To zadanie jest zablokowane! Najpierw wykonaj <white><required-quest></white><yellow>.'
+  # <time> = pozostały czas odnowy
+  cooldown:
+    error: true
+    message: '<yellow>Trwa odnowa tego zadania. Poczekaj jeszcze <white><time></white><yellow>.'
+  already-completed:
+    error: true
+    message: '<yellow>To zadanie zostało już wykonane i nie można go powtórzyć.'
+  # <limit> = twój limit rozpoczętych zadań
+  limit:
+    error: true
+    message: '<yellow>Masz już rozpoczętą maksymalną liczbę zadań <dark_gray>(</dark_gray><white><limit></white><dark_gray>)</dark_gray><yellow>.'
+  # Wykonanie zadania (<player> = gracz)
+  completed:
+    message: '<yellow>Wykonałeś zadanie <white><quest></white><yellow>! Nagrody zostały przyznane.'
+    title: '<gradient:#FF6E1B:#FFAC27><bold>ZADANIE WYKONANE!</bold></gradient>'
+    subtitle: '<white><quest>'
+    time-title: '0.3;2.5;0.5'
+  # Ogłoszenie dla wszystkich (quests.broadcast-completion w config.yml), <player>
+  completed-broadcast:
+    message: '<yellow>Gracz <white><player></white> <yellow>wykonał zadanie <white><quest></white><yellow>!'
+
+tracking:
+  # Postęp śledzonego zadania — pokazywany przy każdym postępie i co tracking.refresh-ticks
+  progress:
+    actionbar: '<white><quest> <dark_gray>|</dark_gray> <yellow>Postęp w zadaniu<dark_gray>:</dark_gray> <color:#05fa11><progress></color><dark_gray>/</dark_gray><color:#f01f1f><required></color>'

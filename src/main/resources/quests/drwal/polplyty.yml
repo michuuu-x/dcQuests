@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PÓŁPŁYTY' # Nazwa zadania
+order: 24 # Kolejność w menu kategorii
+material: OAK_SLAB # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [OAK_SLAB, SPRUCE_SLAB, BIRCH_SLAB, JUNGLE_SLAB, ACACIA_SLAB, DARK_OAK_SLAB, MANGROVE_SLAB, CHERRY_SLAB, PALE_OAK_SLAB, BAMBOO_SLAB, CRIMSON_SLAB, WARPED_SLAB] # Wytworzone przedmioty
+description: 'Wytwórz <amount> drewnianych półpłyt!' # Opis celu
+
+levels:
+  1:
+    amount: 128
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 256
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 512
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 1024
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

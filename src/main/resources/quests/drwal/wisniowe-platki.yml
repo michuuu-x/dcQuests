@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'WIŚNIOWE PŁATKI' # Nazwa zadania
+order: 78 # Kolejność w menu kategorii
+material: PINK_PETALS # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [PINK_PETALS] # Różowe płatki z wiśniowych gajów
+description: 'Zbierz <amount> kępek różowych płatków!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 64
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 128
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 256
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

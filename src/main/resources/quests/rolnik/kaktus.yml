@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'KAKTUS' # Nazwa zadania
+order: 17 # Kolejność w menu kategorii
+material: CACTUS # Ikona zadania
+type: BREAK # Rodzaj celu — wyrośnięty kaktus (posadzony przez gracza się nie liczy)
+filter: [CACTUS] # Co się liczy
+description: 'Zbierz <amount> bloków kaktusa!' # Opis celu
+
+levels:
+  1:
+    amount: 64
+    money: 250
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '250⛃']
+  2:
+    amount: 128
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  3:
+    amount: 256
+    money: 750
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '750⛃']
+  4:
+    amount: 512
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']

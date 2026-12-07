@@ -1,0 +1,20 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Ustawienia kategorii (opis kluczy: patrz quests/gornik/category.yml)
+name: 'DRWAL' # Nazwa kategorii w nazwach zadań
+title: '<black><bold>ZADANIA DRWALA' # Tytuł menu kategorii
+cooldown: 120h # Odnowa zadań tej kategorii
+
+menu:
+  slot: 13 # Slot w menus/main.yml
+  material: GOLDEN_AXE # Ikona
+  name: '<color:#fcb138><bold>ZADANIA DRWALA'
+  lore:
+    - '<dark_gray>•</dark_gray> <white>Chcesz mieć <color:#fc7544>mięśnie</color> <white>jak prawdziwy drwal?'
+    - '<dark_gray>•</dark_gray> <white>Zacznij <color:#fc7544>ścinać drzewa</color><white>.'
+    - ''
+    - '<dark_gray>•</dark_gray> <white>Łącznie zadań<dark_gray>:</dark_gray> <yellow><total>'
+    - '<dark_gray>•</dark_gray> <white>Wykonanych zadań<dark_gray>:</dark_gray> <yellow><completed>'
+    - ''
+    - '<gradient:#FF6E1B:#FFAC27>Kliknij</gradient> <dark_gray>|</dark_gray> <white>żeby podejrzeć'

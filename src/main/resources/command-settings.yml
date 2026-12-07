@@ -1,0 +1,42 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Ustawienia komend. Zmiana nazw, aliasów i opisu wymaga RESTARTU serwera (reload ich nie przeładuje).
+
+# Główna komenda: /zadania — otwiera menu zadań
+main:
+  name: zadania # Nazwa komendy
+  aliases: # Aliasy komendy
+    - quests
+    - quest
+    - zadanie
+  description: 'Serwerowe zadania — wykonuj zadania i odbieraj nagrody' # Opis widoczny w /help
+
+# Podkomendy /zadania — każda ma nazwę i opcjonalne aliasy
+subcommands:
+  # /zadania help — lista komend
+  help:
+    name: help
+    aliases: [pomoc]
+  # /zadania rozpoczete — rozpoczęte zadania
+  active:
+    name: rozpoczete
+    aliases: [active, aktywne]
+  # /zadania kategoria <id> — otwiera kategorię (id = nazwa folderu w quests/)
+  category:
+    name: kategoria
+    aliases: [category]
+  # /zadania reload — przeładowanie konfiguracji
+  reload:
+    name: reload
+    aliases: [rl]
+  # /zadania admin ... — komendy administracyjne
+  admin:
+    name: admin
+    aliases: []
+  # /zadania admin reset <gracz> — usuwa cały postęp gracza
+  admin-reset:
+    name: reset
+  # /zadania admin complete <gracz> <zadanie> — kończy zadanie z nagrodą (np. gornik:ziemia:1)
+  admin-complete:
+    name: complete

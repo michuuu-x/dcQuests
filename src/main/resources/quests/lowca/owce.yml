@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'BARANINA' # Nazwa zadania
+order: 26 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 292df216ecd27624ac771bacfbfe006e1ed84a79e9270be0f88e9c8791d1ece4 # Główka moba (tekstura z textures.minecraft.net)
+type: KILL # Rodzaj celu — zabicie moba
+filter: [SHEEP] # Mob
+description: 'Zabij <amount> owiec!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 250
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '250⛃']
+  2:
+    amount: 64
+    money: 500
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '500⛃']
+  3:
+    amount: 128
+    money: 750
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '750⛃']
+  4:
+    amount: 256
+    money: 1000
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1000⛃']

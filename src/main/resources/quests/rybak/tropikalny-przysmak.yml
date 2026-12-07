@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'TROPIKALNY PRZYSMAK' # Nazwa zadania
+order: 38 # Kolejność w menu kategorii
+material: TROPICAL_FISH # Ikona zadania
+type: CONSUME # Rodzaj celu — zjedzenie
+filter: [TROPICAL_FISH] # Zjedzone przedmioty
+description: 'Zjedz <amount> ryb tropikalnych!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 300
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '300⛃']
+  2:
+    amount: 16
+    money: 600
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '600⛃']
+  3:
+    amount: 32
+    money: 900
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '900⛃']
+  4:
+    amount: 64
+    money: 1200
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1200⛃']

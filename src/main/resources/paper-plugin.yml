@@ -1,0 +1,37 @@
+name: dcQuests
+version: '${version}'
+main: pl.dcplugins.Main
+description: 'Serwerowe zadania z kategoriami i poziomami — DcPlugins'
+authors:
+  - DcPlugins
+api-version: '26.3'
+load: POSTWORLD
+
+dependencies:
+  server:
+    Vault:
+      load: BEFORE
+      required: false
+      join-classpath: true
+    PlaceholderAPI:
+      load: BEFORE
+      required: false
+      join-classpath: true
+    Nexo:
+      load: BEFORE
+      required: false
+      join-classpath: true
+
+permissions:
+  dcquests.use:
+    description: 'Menu zadań (/zadania): rozpoczynanie, śledzenie i anulowanie zadań'
+    default: true
+  dcquests.limit.*:
+    description: 'Limit rozpoczętych naraz zadań z limits.ranks w config.yml: dcquests.limit.<ranga> (najwyższy wygrywa)'
+    default: false
+  dcquests.admin:
+    description: 'Admin: /zadania admin reset|complete — reset postępu i ręczne ukończenie zadania'
+    default: op
+  dcquests.reload:
+    description: 'Przeładowanie konfiguracji (/zadania reload)'
+    default: op

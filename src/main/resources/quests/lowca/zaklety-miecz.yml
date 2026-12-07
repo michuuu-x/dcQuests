@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZAKLĘTY MIECZ' # Nazwa zadania
+order: 33 # Kolejność w menu kategorii
+material: DIAMOND_SWORD # Ikona zadania
+type: ENCHANT_ITEM # Rodzaj celu — zaklęcie przedmiotu w stole
+filter: [WOODEN_SWORD, STONE_SWORD, COPPER_SWORD, IRON_SWORD, GOLDEN_SWORD, DIAMOND_SWORD, NETHERITE_SWORD] # Zaklinane przedmioty
+description: 'Zaklnij <amount> mieczy w stole do zaklęć!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 400
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '400⛃']
+  2:
+    amount: 4
+    money: 800
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '800⛃']
+  3:
+    amount: 8
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']
+  4:
+    amount: 16
+    money: 1600
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1600⛃']

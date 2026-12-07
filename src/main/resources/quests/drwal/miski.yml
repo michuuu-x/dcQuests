@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'MISKI' # Nazwa zadania
+order: 32 # Kolejność w menu kategorii
+material: BOWL # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [BOWL] # Wytworzone przedmioty
+description: 'Wytwórz <amount> drewnianych misek!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 200
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '200⛃']
+  2:
+    amount: 64
+    money: 400
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '400⛃']
+  3:
+    amount: 128
+    money: 600
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '600⛃']
+  4:
+    amount: 256
+    money: 800
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '800⛃']

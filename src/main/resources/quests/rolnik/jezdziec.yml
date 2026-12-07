@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'JEŹDZIEC' # Nazwa zadania
+order: 43 # Kolejność w menu kategorii
+material: SADDLE # Ikona zadania
+head: 2f14d79b02e7382f35ebc25b93d564d2327c102d955b5e132b8c6da105ab8d3d # Główka moba (tekstura z textures.minecraft.net)
+type: RIDE_MOB # Rodzaj celu — jazda na mobie (postęp = bloki)
+filter: [HORSE, DONKEY, MULE, CAMEL] # Wierzchowce
+description: 'Przejedź <amount> bloków konno!' # Opis celu
+
+levels:
+  1:
+    amount: 500
+    money: 250
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '250⛃']
+  2:
+    amount: 1000
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  3:
+    amount: 2000
+    money: 750
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '750⛃']
+  4:
+    amount: 4000
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']

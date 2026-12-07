@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'AMETYST' # Nazwa zadania
+order: 16 # Kolejność w menu kategorii
+material: AMETHYST_SHARD # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [AMETHYST_CLUSTER] # Co się liczy — w pełni wyrośnięte kryształy
+description: 'Zbierz <amount> kryształów ametystu!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 400
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '400⛃']
+  2:
+    amount: 32
+    money: 800
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '800⛃']
+  3:
+    amount: 64
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']
+  4:
+    amount: 128
+    money: 1600
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1600⛃']

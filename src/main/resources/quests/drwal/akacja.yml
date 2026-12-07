@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'AKACJA' # Nazwa zadania
+order: 7 # Kolejność w menu kategorii
+material: ACACIA_LOG # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [ACACIA_LOG] # Co się liczy
+description: 'Zetnij <amount> pni akacji!' # Opis celu
+
+levels:
+  1:
+    amount: 64
+    money: 300
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '300⛃']
+  2:
+    amount: 128
+    money: 600
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '600⛃']
+  3:
+    amount: 256
+    money: 900
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '900⛃']
+  4:
+    amount: 512
+    money: 1200
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1200⛃']

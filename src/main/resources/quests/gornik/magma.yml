@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'MAGMA' # Nazwa zadania
+order: 39 # Kolejność w menu kategorii
+material: MAGMA_BLOCK # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [MAGMA_BLOCK] # Co się liczy
+description: 'Wykop <amount> bloków magmy!' # Opis celu
+
+levels:
+  1:
+    amount: 64
+    money: 400
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '400⛃']
+  2:
+    amount: 128
+    money: 800
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '800⛃']
+  3:
+    amount: 256
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']
+  4:
+    amount: 512
+    money: 1600
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1600⛃']

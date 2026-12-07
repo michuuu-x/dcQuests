@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'KAMIEŃ KRESU' # Nazwa zadania
+order: 29 # Kolejność w menu kategorii
+material: END_STONE # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [END_STONE] # Co się liczy
+description: 'Wykop <amount> bloków kamienia Kresu!' # Opis celu
+
+levels:
+  1:
+    amount: 128
+    money: 400
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '400⛃']
+  2:
+    amount: 256
+    money: 800
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '800⛃']
+  3:
+    amount: 512
+    money: 1200
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1200⛃']
+  4:
+    amount: 1024
+    money: 1600
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1600⛃']

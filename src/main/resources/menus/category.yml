@@ -1,0 +1,118 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 2
+
+# Menu zadań jednej kategorii. Placeholdery tytułu: <category>, <page>, <pages>
+# (kategoria może mieć własny tytuł — klucz title w quests/<kategoria>/category.yml)
+title: '<black><bold>ZADANIA <category>'
+rows: 6 # Liczba rzędów menu (1-6)
+
+# Grupy slotów: każde zadanie (łańcuch poziomów) zajmuje jedną grupę, poziomy idą po kolei od lewej.
+# Wpis to zakres "od-do" albo lista slotów, np. [9, 10, 11, 12]. Liczba grup = liczba zadań na stronie.
+# Gdy zadanie ma więcej poziomów niż slotów w grupie, widać poziomy od pierwszego niewykonanego.
+chain-slots:
+  - '9-12'
+  - '14-17'
+  - '18-21'
+  - '23-26'
+  - '27-30'
+  - '32-35'
+  - '36-39'
+  - '41-44'
+
+items:
+  back: # Powrót do menu głównego
+    slot: 45
+    material: BARRIER
+    name: '<white>⏴ Powrót'
+  previous: # Poprzednia strona (widoczna, gdy jest)
+    slot: 48
+    material: ARROW
+    name: '<white>⏴ Poprzednia strona'
+  page: # Numer strony (bez akcji)
+    slot: 49
+    material: ITEM_FRAME
+    name: '<color:#fcb138><bold>STRONA <page><dark_gray>/</dark_gray><pages>'
+  next: # Następna strona (widoczna, gdy jest)
+    slot: 50
+    material: ARROW
+    name: '<white>Następna strona ⏵'
+
+# Wygląd poziomu zadania.
+# Placeholdery: <quest>, <category>, <name>, <level>, <description>, <amount>, <progress>, <required>, <percent>,
+# <completion-status> (linia z completion-status), <rewards> (linie nagród, sama w linii),
+# <track-lines> (linie z track-lines, sama w linii, tylko rozpoczęte zadanie).
+# Kliknięcia: lewy = rozpocznij, scroll albo Shift + lewy = śledź / przestań śledzić, prawy = anuluj.
+quest:
+  name: '<color:#fcb138><bold><quest>' # Nazwa zadania dostępnego i rozpoczętego (materiał z pliku zadania)
+  lore:
+    available: # Zadanie, które można rozpocząć
+      - '<dark_gray>•</dark_gray> <white>Wykonaj zadanie, żeby odblokować'
+      - '<dark_gray>•</dark_gray> <white>dalsze poziomy i odebrać nagrody!'
+      - '<dark_gray>•</dark_gray> <completion-status>'
+      - ''
+      - '<color:#fc7544><bold>INFORMACJE O ZADANIU</bold><dark_gray>:'
+      - '<dark_gray>•</dark_gray> <white><description>'
+      - '<dark_gray>•</dark_gray> <white>Postęp w zadaniu<dark_gray>:</dark_gray> <color:#05fa11><progress><dark_gray>/</dark_gray><color:#f01f1f><required>'
+      - ''
+      - '<color:#fc7544><bold>NAGRODY</bold><dark_gray>:'
+      - '<rewards>'
+      - ''
+      - '<gradient:#FF6E1B:#FFAC27>Kliknij lewym</gradient> <dark_gray>|</dark_gray> <white>żeby rozpocząć zadanie'
+    active: # Rozpoczęte zadanie
+      - '<dark_gray>•</dark_gray> <white>Wykonaj zadanie, żeby odblokować'
+      - '<dark_gray>•</dark_gray> <white>dalsze poziomy i odebrać nagrody!'
+      - '<dark_gray>•</dark_gray> <completion-status>'
+      - ''
+      - '<color:#fc7544><bold>INFORMACJE O ZADANIU</bold><dark_gray>:'
+      - '<dark_gray>•</dark_gray> <white><description>'
+      - '<dark_gray>•</dark_gray> <white>Postęp w zadaniu<dark_gray>:</dark_gray> <color:#05fa11><progress><dark_gray>/</dark_gray><color:#f01f1f><required>'
+      - ''
+      - '<color:#fc7544><bold>NAGRODY</bold><dark_gray>:'
+      - '<rewards>'
+      - ''
+      - '<track-lines>'
+      - '<gradient:#FF6E1B:#FFAC27>Kliknij prawym</gradient> <dark_gray>|</dark_gray> <white>żeby anulować zadanie'
+
+  # Linia <completion-status>: never = jeszcze nie wykonane, done = wykonane (<times> = ile razy)
+  completion-status:
+    never: '<color:#f01f1f>Zadanie nie zostało wykonane ani razu!'
+    done: '<color:#05fa11>Zadanie wykonano już <times> razy!'
+
+  # Linie <track-lines> w rozpoczętym zadaniu
+  track-lines:
+    tracked:
+      - '<dark_gray>•</dark_gray> <color:#05fa11>Śledzisz to zadanie!'
+      - '<gradient:#FF6E1B:#FFAC27>Kliknij scrollem</gradient> <dark_gray>|</dark_gray> <white>żeby przestać śledzić'
+    untracked:
+      - '<gradient:#FF6E1B:#FFAC27>Kliknij scrollem</gradient> <dark_gray>|</dark_gray> <white>żeby śledzić zadanie'
+
+  reward-line: '<dark_gray>•</dark_gray> <white><reward>' # Jedna linia w <rewards> (<reward> = wpis z rewards zadania)
+  # Linie <rewards>, gdy zadanie nie ma opisanych nagród
+  no-rewards:
+    - '<dark_gray>•</dark_gray> <white>Brak'
+
+  # Zablokowany poziom (poprzedni nie został wykonany). <required-quest> = zadanie do wykonania
+  # Możesz ustawić head: <tekstura>, żeby pokazać własną główkę zamiast materiału.
+  locked:
+    material: RED_CONCRETE
+    name: '<color:#f01f1f><bold>ZADANIE ZABLOKOWANE!'
+    lore:
+      - '<dark_gray>•</dark_gray> <white>Musisz wykonać <color:#f01f1f>wcześniejsze</color> <white>zadania,'
+      - '<dark_gray>•</dark_gray> <white>żeby zyskać dostęp do tego!'
+      - ''
+      - '<dark_gray>•</dark_gray> <white>Wykonaj zadanie<dark_gray>:</dark_gray> <color:#05fa11><required-quest>'
+  # Wykonany poziom w trakcie odnowy. <time> = pozostały czas
+  cooldown:
+    material: CLOCK
+    name: '<color:#f01f1f><bold>TRWA ODNOWA ZADANIA!'
+    lore:
+      - '<dark_gray>•</dark_gray> <color:#05fa11>Zadanie zostało już wykonane!'
+      - '<dark_gray>•</dark_gray> <white>Musisz poczekać <yellow><time></yellow> <white>na odnowienie'
+      - '<dark_gray>•</dark_gray> <white>zadania, żeby móc ponownie przystąpić.'
+  # Wykonany poziom zadania jednorazowego (cooldown: -1)
+  completed:
+    material: LIME_DYE
+    name: '<color:#05fa11><bold>ZADANIE WYKONANE!'
+    lore:
+      - '<dark_gray>•</dark_gray> <white><quest>'
+      - '<dark_gray>•</dark_gray> <white>To zadanie jest jednorazowe.'

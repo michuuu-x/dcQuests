@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ROZDYMKA' # Nazwa zadania
+order: 6 # Kolejność w menu kategorii
+material: PUFFERFISH # Ikona zadania
+type: FISH_CAUGHT # Rodzaj celu — złowienie przedmiotu wędką
+filter: [PUFFERFISH] # Złowione przedmioty
+description: 'Złów <amount> rozdymek!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 350
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '350⛃']
+  2:
+    amount: 8
+    money: 700
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '700⛃']
+  3:
+    amount: 12
+    money: 1050
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1050⛃']
+  4:
+    amount: 16
+    money: 1400
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1400⛃']

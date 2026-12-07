@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'RAFA KORALOWA' # Nazwa zadania
+order: 17 # Kolejność w menu kategorii
+material: BRAIN_CORAL_BLOCK # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [TUBE_CORAL_BLOCK, BRAIN_CORAL_BLOCK, BUBBLE_CORAL_BLOCK, FIRE_CORAL_BLOCK, HORN_CORAL_BLOCK] # Żywe bloki koralowca
+description: 'Wydobądź <amount> bloków koralowca!' # Opis celu
+
+levels:
+  1:
+    amount: 32
+    money: 300
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '300⛃']
+  2:
+    amount: 64
+    money: 600
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '600⛃']
+  3:
+    amount: 128
+    money: 900
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '900⛃']
+  4:
+    amount: 256
+    money: 1200
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1200⛃']

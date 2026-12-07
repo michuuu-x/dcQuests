@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'OWCE' # Nazwa zadania
+order: 11 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 292df216ecd27624ac771bacfbfe006e1ed84a79e9270be0f88e9c8791d1ece4 # Główka moba (tekstura z textures.minecraft.net)
+type: SHEAR # Rodzaj celu — strzyżenie
+filter: [SHEEP] # Mob
+description: 'Ostrzyż <amount> owiec!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 250
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '250⛃']
+  2:
+    amount: 32
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  3:
+    amount: 64
+    money: 750
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '750⛃']
+  4:
+    amount: 128
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']

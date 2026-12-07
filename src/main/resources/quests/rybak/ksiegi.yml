@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZATOPIONE KSIĘGI' # Nazwa zadania
+order: 34 # Kolejność w menu kategorii
+material: ENCHANTED_BOOK # Ikona zadania
+type: FISH_CAUGHT # Rodzaj celu — złowienie przedmiotu wędką
+filter: [ENCHANTED_BOOK] # Złowione przedmioty
+description: 'Wyłów z wody <amount> zaklętych ksiąg!' # Opis celu
+
+levels:
+  1:
+    amount: 1
+    money: 500
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '500⛃']
+  2:
+    amount: 2
+    money: 1000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1000⛃']
+  3:
+    amount: 4
+    money: 1500
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1500⛃']
+  4:
+    amount: 8
+    money: 2000
+    commands: ['crate key give <player> rybak 3']
+    rewards: ['3x Klucz Rybaka', '2000⛃']

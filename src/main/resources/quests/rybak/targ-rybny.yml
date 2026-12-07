@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'TARG RYBNY' # Nazwa zadania
+order: 68 # Kolejność w menu kategorii
+material: COOKED_SALMON # Ikona zadania
+type: TRADE # Rodzaj celu — handel z wieśniakiem (filtr = kupiony przedmiot)
+filter: [COOKED_COD, COOKED_SALMON, COD_BUCKET, FISHING_ROD, CAMPFIRE] # Towary rybaka
+description: 'Kup od rybaka <amount> towarów!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 250
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '250⛃']
+  2:
+    amount: 16
+    money: 500
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '500⛃']
+  3:
+    amount: 32
+    money: 750
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '750⛃']
+  4:
+    amount: 64
+    money: 1000
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1000⛃']

@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'GHAST' # Nazwa zadania
+order: 14 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 8b6a72138d69fbbd2fea3fa251cabd87152e4f1c97e5f986bf685571db3cc0 # Główka moba (tekstura z textures.minecraft.net)
+type: KILL # Rodzaj celu — zabicie moba
+filter: [GHAST] # Mob
+description: 'Zabij <amount> ghastów!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 500
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '500⛃']
+  2:
+    amount: 8
+    money: 1000
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '1000⛃']
+  3:
+    amount: 16
+    money: 1500
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1500⛃']
+  4:
+    amount: 32
+    money: 2000
+    commands: ['crate key give <player> lowca 3']
+    rewards: ['3x Klucz Łowcy', '2000⛃']

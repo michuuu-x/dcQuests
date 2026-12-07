@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'LIŚCIE' # Nazwa zadania
+order: 16 # Kolejność w menu kategorii
+material: OAK_LEAVES # Ikona zadania
+type: BREAK # Rodzaj celu (liście, które same opadły, się nie liczą)
+filter: [OAK_LEAVES, SPRUCE_LEAVES, BIRCH_LEAVES, JUNGLE_LEAVES, ACACIA_LEAVES, DARK_OAK_LEAVES, MANGROVE_LEAVES, CHERRY_LEAVES, PALE_OAK_LEAVES, AZALEA_LEAVES, FLOWERING_AZALEA_LEAVES] # Co się liczy
+description: 'Zniszcz <amount> bloków liści!' # Opis celu
+
+levels:
+  1:
+    amount: 256
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 512
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 1024
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 2048
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

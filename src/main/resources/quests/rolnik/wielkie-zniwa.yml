@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'WIELKIE ŻNIWA' # Nazwa zadania
+order: 78 # Kolejność w menu kategorii
+material: HAY_BLOCK # Ikona zadania
+type: HARVEST_CROP # Rodzaj celu — zebranie dojrzałej uprawy
+filter: [WHEAT, CARROTS, POTATOES, BEETROOTS] # Wszystkie podstawowe uprawy
+description: 'Zbierz <amount> dojrzałych upraw!' # Opis celu
+
+levels:
+  1:
+    amount: 256
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  2:
+    amount: 512
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']
+  3:
+    amount: 1024
+    money: 1500
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1500⛃']
+  4:
+    amount: 2048
+    money: 2000
+    commands: ['crate key give <player> rolnik 3']
+    rewards: ['3x Klucz Rolnika', '2000⛃']

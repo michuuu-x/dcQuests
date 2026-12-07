@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'KROWY' # Nazwa zadania
+order: 5 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 87e7193a0c3ff82c18927d5a73015f057d087ff92c4bce1557be4623d30950ff # Główka moba (tekstura z textures.minecraft.net)
+type: BREED_ENTITY # Rodzaj celu — rozmnażanie zwierząt
+filter: [COW] # Mob
+description: 'Rozmnóż <amount> krów!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 250
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '250⛃']
+  2:
+    amount: 16
+    money: 500
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '500⛃']
+  3:
+    amount: 32
+    money: 750
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '750⛃']
+  4:
+    amount: 64
+    money: 1000
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1000⛃']

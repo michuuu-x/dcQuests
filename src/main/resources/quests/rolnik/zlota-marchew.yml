@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ZŁOTA MARCHEW' # Nazwa zadania
+order: 26 # Kolejność w menu kategorii
+material: GOLDEN_CARROT # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [GOLDEN_CARROT] # Wytworzone przedmioty
+description: 'Wytwórz <amount> złotych marchewek!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 400
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '400⛃']
+  2:
+    amount: 32
+    money: 800
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '800⛃']
+  3:
+    amount: 64
+    money: 1200
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1200⛃']
+  4:
+    amount: 128
+    money: 1600
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1600⛃']

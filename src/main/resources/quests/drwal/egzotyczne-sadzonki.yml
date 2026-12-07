@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'EGZOTYCZNE SADZONKI' # Nazwa zadania
+order: 44 # Kolejność w menu kategorii
+material: MANGROVE_PROPAGULE # Ikona zadania
+type: PLACE # Rodzaj celu — postawienie bloku (zasadzenie)
+filter: [MANGROVE_PROPAGULE, PALE_OAK_SAPLING, AZALEA, FLOWERING_AZALEA] # Rzadsze sadzonki
+description: 'Zasadź <amount> egzotycznych sadzonek!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 32
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 64
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 128
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

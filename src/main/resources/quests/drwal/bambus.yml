@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'BAMBUS' # Nazwa zadania
+order: 13 # Kolejność w menu kategorii
+material: BAMBOO # Ikona zadania
+type: BREAK # Rodzaj celu — wyrośnięty bambus (posadzony przez gracza się nie liczy)
+filter: [BAMBOO] # Co się liczy
+description: 'Zetnij <amount> bloków bambusa!' # Opis celu
+
+levels:
+  1:
+    amount: 128
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 256
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 512
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 1024
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']

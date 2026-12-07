@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'NAPRAWA KILOFA' # Nazwa zadania
+order: 54 # Kolejność w menu kategorii
+material: DIAMOND_PICKAXE # Ikona zadania
+type: ITEM_MEND # Rodzaj celu — naprawa przez Mending (postęp = naprawione punkty)
+filter: [WOODEN_PICKAXE, STONE_PICKAXE, COPPER_PICKAXE, IRON_PICKAXE, GOLDEN_PICKAXE, DIAMOND_PICKAXE, NETHERITE_PICKAXE] # Kilofy
+description: 'Napraw Mendingiem <amount> punktów wytrzymałości kilofów!' # Opis celu
+
+levels:
+  1:
+    amount: 250
+    money: 250
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '250⛃']
+  2:
+    amount: 500
+    money: 500
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '500⛃']
+  3:
+    amount: 1000
+    money: 750
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '750⛃']
+  4:
+    amount: 2000
+    money: 1000
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1000⛃']

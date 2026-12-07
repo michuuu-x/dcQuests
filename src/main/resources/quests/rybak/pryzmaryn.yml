@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'PRYZMARYN' # Nazwa zadania
+order: 18 # Kolejność w menu kategorii
+material: PRISMARINE # Ikona zadania
+type: BREAK # Rodzaj celu (postawione przez gracza bloki się nie liczą)
+filter: [PRISMARINE, PRISMARINE_BRICKS, DARK_PRISMARINE] # Bloki z podwodnych monumentów
+description: 'Rozbierz <amount> bloków pryzmarynu z monumentów!' # Opis celu
+
+levels:
+  1:
+    amount: 128
+    money: 400
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '400⛃']
+  2:
+    amount: 256
+    money: 800
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '800⛃']
+  3:
+    amount: 512
+    money: 1200
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1200⛃']
+  4:
+    amount: 1024
+    money: 1600
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1600⛃']

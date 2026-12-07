@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ŻABY' # Nazwa zadania
+order: 26 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: ab13bee9dc7d046fb275bbbc0619ee38e64640bdfacff639757d97279bedc026 # Główka moba (tekstura z textures.minecraft.net)
+type: BREED_ENTITY # Rodzaj celu — rozmnażanie zwierząt (liczy się złożenie skrzeku)
+filter: [FROG] # Mob
+description: 'Rozmnóż <amount> razy żaby!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 400
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '400⛃']
+  2:
+    amount: 8
+    money: 800
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '800⛃']
+  3:
+    amount: 16
+    money: 1200
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1200⛃']
+  4:
+    amount: 32
+    money: 1600
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1600⛃']

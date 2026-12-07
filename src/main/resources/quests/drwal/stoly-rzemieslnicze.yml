@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'STOŁY RZEMIEŚLNICZE' # Nazwa zadania
+order: 25 # Kolejność w menu kategorii
+material: CRAFTING_TABLE # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [CRAFTING_TABLE] # Wytworzone przedmioty
+description: 'Wytwórz <amount> stołów rzemieślniczych!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 200
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '200⛃']
+  2:
+    amount: 16
+    money: 400
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '400⛃']
+  3:
+    amount: 32
+    money: 600
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '600⛃']
+  4:
+    amount: 64
+    money: 800
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '800⛃']

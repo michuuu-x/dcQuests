@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'CUKIERNIK' # Nazwa zadania
+order: 20 # Kolejność w menu kategorii
+material: CAKE # Ikona zadania
+type: CRAFT # Rodzaj celu — wytwarzanie (postęp = liczba sztuk)
+filter: [CAKE] # Wytworzone przedmioty
+description: 'Upiecz <amount> ciast!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 300
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '300⛃']
+  2:
+    amount: 8
+    money: 600
+    commands: ['crate key give <player> rolnik 1']
+    rewards: ['1x Klucz Rolnika', '600⛃']
+  3:
+    amount: 16
+    money: 900
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '900⛃']
+  4:
+    amount: 32
+    money: 1200
+    commands: ['crate key give <player> rolnik 2']
+    rewards: ['2x Klucz Rolnika', '1200⛃']

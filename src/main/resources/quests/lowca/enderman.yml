@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'ENDERMAN' # Nazwa zadania
+order: 6 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 59d22acc5aa80cd96b97ba68b1d6764030d87036e605d0b21538ee6239f1f414 # Główka moba (tekstura z textures.minecraft.net)
+type: KILL # Rodzaj celu — zabicie moba
+filter: [ENDERMAN] # Mob
+description: 'Zabij <amount> endermanów!' # Opis celu
+
+levels:
+  1:
+    amount: 8
+    money: 500
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '500⛃']
+  2:
+    amount: 16
+    money: 1000
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1000⛃']
+  3:
+    amount: 32
+    money: 1500
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1500⛃']
+  4:
+    amount: 64
+    money: 2500
+    commands: ['crate key give <player> lowca 3']
+    rewards: ['3x Klucz Łowcy', '2500⛃']

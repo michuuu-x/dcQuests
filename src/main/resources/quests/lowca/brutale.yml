@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'BRUTALE' # Nazwa zadania
+order: 55 # Kolejność w menu kategorii
+material: PIGLIN_BRUTE_SPAWN_EGG # Ikona zadania
+type: KILL # Rodzaj celu — zabicie moba
+filter: [PIGLIN_BRUTE] # Brutalne pigliny z bastionów
+description: 'Zabij <amount> brutalnych piglinów!' # Opis celu
+
+levels:
+  1:
+    amount: 4
+    money: 300
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '300⛃']
+  2:
+    amount: 8
+    money: 600
+    commands: ['crate key give <player> lowca 1']
+    rewards: ['1x Klucz Łowcy', '600⛃']
+  3:
+    amount: 16
+    money: 900
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '900⛃']
+  4:
+    amount: 32
+    money: 1200
+    commands: ['crate key give <player> lowca 2']
+    rewards: ['2x Klucz Łowcy', '1200⛃']

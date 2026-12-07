@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'SPAWNERY' # Nazwa zadania
+order: 80 # Kolejność w menu kategorii
+material: SPAWNER # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [SPAWNER] # Spawnery potworów z lochów i kopalni
+description: 'Zniszcz <amount> spawnerów!' # Opis celu
+
+levels:
+  1:
+    amount: 1
+    money: 500
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '500⛃']
+  2:
+    amount: 2
+    money: 1000
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1000⛃']
+  3:
+    amount: 3
+    money: 1500
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1500⛃']
+  4:
+    amount: 5
+    money: 2000
+    commands: ['crate key give <player> gornik 3']
+    rewards: ['3x Klucz Górnika', '2000⛃']

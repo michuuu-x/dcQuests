@@ -1,0 +1,33 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'STRAŻNIK' # Nazwa zadania
+order: 12 # Kolejność w menu kategorii
+material: PLAYER_HEAD # Ikona zadania
+head: 728db6b054235e451d666fc644a086632c6ab22c7cd53565ae826e1d5cc0b17 # Główka moba (tekstura z textures.minecraft.net)
+type: KILL # Rodzaj celu — zabicie moba
+filter: [GUARDIAN, ELDER_GUARDIAN] # Moby
+description: 'Zabij <amount> strażników oceanu!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 500
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '500⛃']
+  2:
+    amount: 32
+    money: 1000
+    commands: ['crate key give <player> rybak 1']
+    rewards: ['1x Klucz Rybaka', '1000⛃']
+  3:
+    amount: 64
+    money: 1500
+    commands: ['crate key give <player> rybak 2']
+    rewards: ['2x Klucz Rybaka', '1500⛃']
+  4:
+    amount: 128
+    money: 2000
+    commands: ['crate key give <player> rybak 3']
+    rewards: ['3x Klucz Rybaka', '2000⛃']

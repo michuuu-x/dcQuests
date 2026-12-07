@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'NETHERYT' # Nazwa zadania
+order: 12 # Kolejność w menu kategorii
+material: ANCIENT_DEBRIS # Ikona zadania
+type: BREAK # Rodzaj celu
+filter: [ANCIENT_DEBRIS] # Co się liczy
+description: 'Wykop <amount> starożytnych zgliszczy!' # Opis celu
+
+levels:
+  1:
+    amount: 2
+    money: 750
+    commands: ['crate key give <player> gornik 1']
+    rewards: ['1x Klucz Górnika', '750⛃']
+  2:
+    amount: 4
+    money: 1500
+    commands: ['crate key give <player> gornik 2']
+    rewards: ['2x Klucz Górnika', '1500⛃']
+  3:
+    amount: 8
+    money: 2500
+    commands: ['crate key give <player> gornik 3']
+    rewards: ['3x Klucz Górnika', '2500⛃']
+  4:
+    amount: 16
+    money: 4000
+    commands: ['crate key give <player> gornik 4']
+    rewards: ['4x Klucz Górnika', '4000⛃']

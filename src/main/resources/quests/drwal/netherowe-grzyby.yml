@@ -1,0 +1,32 @@
+# Wersja pliku — NIE ZMIENIAJ (używana do automatycznej migracji)
+version: 1
+
+# Opis kluczy: patrz quests/gornik/ziemia.yml
+name: 'NETHEROWE GRZYBY' # Nazwa zadania
+order: 45 # Kolejność w menu kategorii
+material: CRIMSON_FUNGUS # Ikona zadania
+type: PLACE # Rodzaj celu — postawienie bloku (zasadzenie)
+filter: [CRIMSON_FUNGUS, WARPED_FUNGUS] # Szkarłatne i wypaczone grzyby
+description: 'Zasadź <amount> netherowych grzybów!' # Opis celu
+
+levels:
+  1:
+    amount: 16
+    money: 250
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '250⛃']
+  2:
+    amount: 32
+    money: 500
+    commands: ['crate key give <player> drwal 1']
+    rewards: ['1x Klucz Drwala', '500⛃']
+  3:
+    amount: 64
+    money: 750
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '750⛃']
+  4:
+    amount: 128
+    money: 1000
+    commands: ['crate key give <player> drwal 2']
+    rewards: ['2x Klucz Drwala', '1000⛃']
